@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Storage (preserve directories, ignore generated PDFs)
+storage/original_pdfs/*.pdf
+storage/extracted_data/*.json
+storage/processed_documents/*.json
+storage/quarantined_documents/*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

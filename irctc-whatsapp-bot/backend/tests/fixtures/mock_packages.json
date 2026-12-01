@@ -1,0 +1,37 @@
+[
+  {
+    "url": "/package/TEST-GOA-001",
+    "name": "TEST DATA - Goa Beach Paradise Tour",
+    "category": "domestic",
+    "code": "TEST-GOA-001",
+    "destination": "Goa"
+  },
+  {
+    "url": "/package/TEST-KASHI-001",
+    "name": "TEST DATA - Kashi Yatra Pilgrimage",
+    "category": "pilgrimage",
+    "code": "TEST-KASHI-001",
+    "destination": "Varanasi"
+  },
+  {
+    "url": "/package/TEST-KERALA-001",
+    "name": "TEST DATA - Kerala Backwaters Tour",
+    "category": "domestic",
+    "code": "TEST-KERALA-001",
+    "destination": "Kerala"
+  },
+  {
+    "url": "/package/TEST-SHIMLA-001",
+    "name": "TEST DATA - Shimla Manali Hill Tour",
+    "category": "domestic",
+    "code": "TEST-SHIMLA-001",
+    "destination": "Shimla"
+  },
+  {
+    "url": "/package/TEST-RAJASTHAN-001",
+    "name": "TEST DATA - Royal Rajasthan Heritage Tour",
+    "category": "domestic",
+    "code": "TEST-RAJASTHAN-001",
+    "destination": "Rajasthan"
+  }
+]

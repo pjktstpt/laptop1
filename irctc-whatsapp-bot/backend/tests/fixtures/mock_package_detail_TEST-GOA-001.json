@@ -1,0 +1,27 @@
+{
+  "code": "TEST-GOA-001",
+  "name": "TEST DATA - Goa Beach Paradise Tour",
+  "category": "domestic",
+  "destination": "Goa",
+  "description": "SYNTHETIC TEST DATA - 5 nights 6 days Goa beach tour by train. Includes hotel accommodation, sightseeing, and meals. NOT REAL IRCTC INFORMATION.",
+  "duration_days": 6,
+  "duration_nights": 5,
+  "source_url": "https://www.irctctourism.com/package/TEST-GOA-001",
+  "prices": [
+    {"type": "adult_per_person", "amount": "15000.00", "occupancy": "double"},
+    {"type": "single_occ", "amount": "18000.00", "occupancy": "single"},
+    {"type": "child", "amount": "10000.00", "age_range": "5-12 years"}
+  ],
+  "itinerary": [
+    {"day": 1, "destination": "Goa", "activities": ["Arrival at Goa station", "Check-in hotel", "Evening at Miramar Beach"]},
+    {"day": 2, "destination": "North Goa", "activities": ["Calangute Beach", "Anjuna Beach", "Fort Aguada"]},
+    {"day": 3, "destination": "South Goa", "activities": ["Colva Beach", "Benaulim", "Old Goa Churches"]},
+    {"day": 4, "destination": "Goa", "activities": ["Free day", "Optional water sports"]},
+    {"day": 5, "destination": "Goa", "activities": ["Shopping at Mapusa Market", "Dinner cruise"]},
+    {"day": 6, "destination": "Goa", "activities": ["Checkout", "Transfer to station", "Departure"]}
+  ],
+  "inclusions": ["Train tickets (2AC)", "Hotel accommodation (3-star)", "Daily breakfast", "Sightseeing by AC coach", "Tour escort"],
+  "exclusions": ["Airfare", "Lunch and dinner (except specified)", "Entry tickets", "Personal expenses", "Water sports charges"],
+  "departure_dates": ["2025-01-15", "2025-02-01", "2025-03-01"],
+  "pdf_links": []
+}

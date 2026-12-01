@@ -1,0 +1,26 @@
+{
+  "code": "TEST-KASHI-001",
+  "name": "TEST DATA - Kashi Yatra Pilgrimage",
+  "category": "pilgrimage",
+  "destination": "Varanasi",
+  "description": "SYNTHETIC TEST DATA - 4 nights 5 days Kashi, Prayagraj & Ayodhya pilgrimage tour by Bharat Gaurav Train. NOT REAL IRCTC INFORMATION.",
+  "duration_days": 5,
+  "duration_nights": 4,
+  "source_url": "https://www.irctctourism.com/package/TEST-KASHI-001",
+  "prices": [
+    {"type": "adult_per_person", "amount": "12500.00", "occupancy": "double"},
+    {"type": "single_occ", "amount": "15500.00", "occupancy": "single"},
+    {"type": "child", "amount": "8500.00", "age_range": "5-11 years"}
+  ],
+  "itinerary": [
+    {"day": 1, "destination": "Varanasi", "activities": ["Arrival at Varanasi Cantt", "Hotel check-in", "Evening Ganga Aarti at Dashashwamedh Ghat"]},
+    {"day": 2, "destination": "Varanasi", "activities": ["Kashi Vishwanath Temple Darshan", "Sarnath excursion"]},
+    {"day": 3, "destination": "Prayagraj", "activities": ["Triveni Sangam visit", "Anand Bhawan"]},
+    {"day": 4, "destination": "Ayodhya", "activities": ["Ram Janmabhoomi Darshan", "Hanuman Garhi", "Saryu Ghat"]},
+    {"day": 5, "destination": "Varanasi", "activities": ["Morning boat ride", "Return train boarding"]}
+  ],
+  "inclusions": ["Confirmed train journey (3AC)", "AC hotel stay", "Vegetarian meals (Breakfast & Dinner)", "Local AC bus transfers", "Tour manager"],
+  "exclusions": ["Monument camera fees", "Special darshan tickets", "Personal expenses", "Tips and porterage"],
+  "departure_dates": ["2025-01-20", "2025-02-15", "2025-03-10"],
+  "pdf_links": []
+}
